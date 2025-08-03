@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let allArrays = (array1, array2) => {
+        let mer = [...array1, ...array2];
+        let sort = mer.sort((a, b) => a - b);
+        return sort;
+};
+
+let result = allArrays([1, 2, 3, 5, 9], [4, 6, 7, 8]);
+console.log(result);
+
+    </script>
+</body>
+</html>

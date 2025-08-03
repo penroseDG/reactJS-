@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let input = prompt("nhap 1 chu so vao de kiem tra ");
+        let number = Number(input) ;  
+        let check = (number) => {
+            if(isNaN(number)){
+                console.log(`${input} khong phai la chu so `);
+                return;  
+            }
+             let result=(number %2 === 0 )?(`${number} la so chan`):(`${number} la so le `);
+             console.log(result);
+        }
+        check(number);
+    </script>
+</body>
+</html>

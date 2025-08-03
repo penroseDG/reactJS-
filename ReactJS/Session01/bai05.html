@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         const response = {
+                                data: {
+                                    id: 1,
+                                    title: "Destructuring in JavaScript",
+                                    author: {
+                                        name: "Dev",
+                                        email: "Dev@gmail.com",
+                                    },
+                                },
+                            };   
+        let {data} = response ; 
+        let { id , title , author } = data ; 
+        let { name : name1 , email : email1} = author ; 
+        
+        console.log(`${id}`);            
+        console.log("Tiêu đề:", title);
+        console.log("Tác giả (object):", author);
+        console.log("Tên tác giả:", name1);
+        console.log("Email tác giả:", email1);
+
+    </script>
+</body>
+</html>
